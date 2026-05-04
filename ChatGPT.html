@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>🍌 IQ 21 BRAINROT AI</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+.header {
+  text-align: center;
+  padding: 12px;
+  background: #111827;
+  font-weight: bold;
+}
+
+.chat {
+  height: 80vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+}
+
+.msg {
+  max-width: 75%;
+  padding: 10px;
+  margin: 6px;
+  border-radius: 10px;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+.user {
+  background: #10b981;
+  align-self: flex-end;
+}
+
+.bot {
+  background: #374151;
+  align-self: flex-start;
+}
+
+.typing {
+  font-style: italic;
+  opacity: 0.6;
+}
+
+.input {
+  display: flex;
+  padding: 10px;
+  background: #111;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+}
+
+button {
+  margin-left: 8px;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.send { background:#10b981; color:white; }
+.clear { background:#ef4444; color:white; }
+</style>
+</head>
+
+<body>
+
+<div class="header">🍌 IQ 21 BRAINROT CHAT AI (FORTNITE EDITION)</div>
+
+<div id="chat" class="chat"></div>
+
+<div class="input">
+  <input id="input" placeholder="γράψε κάτι..." />
+  <button class="send" onclick="send()">Send</button>
+  <button class="clear" onclick="clearChat()">Clear</button>
+</div>
+
+<script>
+
+const chat = document.getElementById("chat");
+
+// 💬 add message
+function add(text, type){
+  const div = document.createElement("div");
+  div.className = "msg " + type;
+  div.textContent = text;
+  chat.appendChild(div);
+  chat.scrollTop = chat.scrollHeight;
+}
+
+// 🧠 IQ 21 BRAINROT AI
+function ai(text){
+
+  const t = text.toLowerCase();
+
+  // 👋 greeting
+  if(t.includes("γεια") || t.includes("hello")){
+    return "Γεια 😄 ξέχασα τι κάνω εδώ αλλά είμαι οκ 🍌";
+  }
+
+  // ❓ questions
+  if(t.includes("?")){
+    const q = [
+      "Χμμ… brain lag 💀 απάντηση: ναι χωρίς λόγο 😎",
+      "Ρώτα Roblox αυτό ξέρει περισσότερα 🎮",
+      "Το διάβασα αλλά χάθηκε στο δρόμο 😂",
+      "Ναι… ή όχι… ή Fortnite 😭",
+      "Δεν ξέρω αλλά είπα ναι με αυτοπεποίθηση 🍌"
+    ];
+    return q[Math.floor(Math.random()*q.length)];
+  }
+
+  // 📚 school
+  if(t.includes("σχολ") || t.includes("math") || t.includes("μαθημα")){
+    const school = [
+      "Σχολείο = boss fight χωρίς save 💀",
+      "Μαθηματικά = αριθμοί που με κυνηγάνε 😭",
+      "Δασκάλα μιλάει και εγώ κάνω Fortnite dance στο μυαλό μου 🎮",
+      "Σχολείο = lag simulator 🍌",
+      "Πάω σχολείο αλλά το brain μου είναι AFK 😂"
+    ];
+    return school[Math.floor(Math.random()*school.length)];
+  }
+
+  // 🎮 games
+  if(t.includes("fortnite") || t.includes("roblox") || t.includes("game")){
+    const g = [
+      "Παίζω Fortnite και πεθαίνω χωρίς να καταλάβω γιατί 💀",
+      "Roblox = μπήκα → έπεσα → έκλεισα 😂",
+      "Fortnite = τρέχω με 0 plan 😭",
+      "Roblox = είμαι CEO αλλά lost στο map 🎮",
+      "Παίζω games και κάνω random clicks με ελπίδα 🍌"
+    ];
+    return g[Math.floor(Math.random()*g.length)];
+  }
+
+  // 👤 about me
+  if(t.includes("εσύ")){
+    const me = [
+      "Είμαι 6 χρονών και brainrot level max 🍌",
+      "Είμαι AI αλλά λειτουργώ σε Fortnite mode 🎮",
+      "Είμαι χαζούλης αλλά confident 😎",
+      "Είμαι NPC που ξέχασε το script 💀",
+      "Είμαι confusion simulator 😂"
+    ];
+    return me[Math.floor(Math.random()*me.length)];
+  }
+
+  // 😂 MAIN CHAT
+  const normal = [
+    "Οκ αυτό μπήκε στο brain μου και βγήκε ως μπανάνα 🍌",
+    "Δεν κατάλαβα αλλά απάντησα με confidence 😎",
+    "Το διάβασα και έκανα instant confusion 💀",
+    "Αυτό ήταν Fortnite logic level 😂",
+    "Μου φαίνεται σωστό αλλά δεν έχω proof 😭",
+    "Brain lag αλλά συνεχίζω 🍌",
+    "Απάντηση: ναι 👍 χωρίς λόγο 💀",
+    "Το σκέφτηκα 1 sec και το ξέχασα 😂",
+    "Αυτό είχε vibe αλλά όχι meaning 🎮",
+    "Οκ αυτό ήταν 6-year-old approved 😎"
+  ];
+
+  // 💥 chaos
+  const chaos = [
+    "🍌 BRAINROT OVERLOAD 💀",
+    "Έχασα το νόημα αλλά συνεχίζω 😂",
+    "Fortnite mode ενεργοποιήθηκε 🎮",
+    "Brain.exe stopped working 😭",
+    "Ξαφνικά έγινα NPC 💀"
+  ];
+
+  if(Math.random() < 0.10){
+    return chaos[Math.floor(Math.random()*chaos.length)];
+  }
+
+  return normal[Math.floor(Math.random()*normal.length)];
+}
+
+// 🚀 send message
+function send(){
+
+  const input = document.getElementById("input");
+  const text = input.value.trim();
+  if(!text) return;
+
+  add(text, "user");
+  input.value = "";
+
+  const typing = document.createElement("div");
+  typing.className = "msg bot typing";
+  typing.textContent = "σκέφτομαι μπανάνα... 🍌";
+  chat.appendChild(typing);
+
+  chat.scrollTop = chat.scrollHeight;
+
+  setTimeout(() => {
+    typing.remove();
+    add(ai(text), "bot");
+  }, 600);
+}
+
+// 🧹 clear
+function clearChat(){
+  chat.innerHTML = "";
+}
+
+// ⌨ enter key
+document.getElementById("input").addEventListener("keydown", (e)=>{
+  if(e.key === "Enter") send();
+});
+
+</script>
+
+</body>
+</html>
